@@ -20,7 +20,6 @@ public class SumController {
     @GetMapping("/sum")
     public String sum(@RequestParam("a") int a, @RequestParam("b") int b) {
         int result = sumService.sum(a, b);
-
         return "The sum of " + a + " and " + b + " is: " + result;
     }
 }
